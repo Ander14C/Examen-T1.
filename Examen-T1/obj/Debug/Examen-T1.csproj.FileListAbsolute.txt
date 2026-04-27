@@ -1,0 +1,10 @@
+C:\Users\UCC20324\source\repos\Examen-T1\Examen-T1\bin\Debug\Examen-T1.exe.config
+C:\Users\UCC20324\source\repos\Examen-T1\Examen-T1\bin\Debug\Examen-T1.exe
+C:\Users\UCC20324\source\repos\Examen-T1\Examen-T1\bin\Debug\Examen-T1.pdb
+C:\Users\UCC20324\source\repos\Examen-T1\Examen-T1\bin\Debug\Clases.dll
+C:\Users\UCC20324\source\repos\Examen-T1\Examen-T1\bin\Debug\Clases.pdb
+C:\Users\UCC20324\source\repos\Examen-T1\Examen-T1\obj\Debug\Examen-T1.csproj.AssemblyReference.cache
+C:\Users\UCC20324\source\repos\Examen-T1\Examen-T1\obj\Debug\Examen-T1.csproj.CoreCompileInputs.cache
+C:\Users\UCC20324\source\repos\Examen-T1\Examen-T1\obj\Debug\Examen-T1.csproj.Up2Date
+C:\Users\UCC20324\source\repos\Examen-T1\Examen-T1\obj\Debug\Examen-T1.exe
+C:\Users\UCC20324\source\repos\Examen-T1\Examen-T1\obj\Debug\Examen-T1.pdb
